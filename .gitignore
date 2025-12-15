@@ -1,0 +1,6 @@
+*.log
+*.tmp
+*.exe
+*.zip
+__pycache__/
+.env
